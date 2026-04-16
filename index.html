@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>DANGERS OF YAHOO</h2>
+    <p>They are</p>
+    <p id="demo"></p>
+    <script>
+var wrd = "CauSEs LOss Of MoNEy"
+document.write(wrd.toUpperCase())
+document.write("<br>")
+document.write(wrd.toLowerCase())
+document.write("<br>")
+document.write(wrd.startsWith("C"))
+
+document.write("<br>")
+for (i=6; i>=3; i--){
+document.write(i)
+document.write("<br>")
+}
+
+var day;
+switch (new Date().getDay()) {
+    case 0:
+        day = "Monday"
+        break;
+    case 1:
+        day = "Tuesday"
+        break;
+    case 2:
+        day = "Wednesday"
+        break;
+    case 3:
+        day = "Thursday"
+     case 4:
+        day = "Friday"
+        break;
+    case 5:
+        day = "saturday"
+        break;
+    case 6:
+        day = "Sunday"
+      
+}
+
+document.getElementById("demo").innerHTML="Today is " + day
+    </script>
+</body>
+</html>
